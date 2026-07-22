@@ -1,0 +1,37 @@
+[0.340s] Invoking command in '/home/sk/unita_frist_step/src/practice_pkg': PYTHONPATH=/home/sk/unita_frist_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/practice_pkg build --build-base /home/sk/unita_frist_step/build/practice_pkg/build install --record /home/sk/unita_frist_step/build/practice_pkg/install.log --install-scripts $base/lib/practice_pkg --single-version-externally-managed install_data
+[0.479s] running egg_info
+[0.479s] creating ../../build/practice_pkg/practice_pkg.egg-info
+[0.479s] writing ../../build/practice_pkg/practice_pkg.egg-info/PKG-INFO
+[0.479s] writing dependency_links to ../../build/practice_pkg/practice_pkg.egg-info/dependency_links.txt
+[0.479s] writing entry points to ../../build/practice_pkg/practice_pkg.egg-info/entry_points.txt
+[0.479s] writing requirements to ../../build/practice_pkg/practice_pkg.egg-info/requires.txt
+[0.480s] writing top-level names to ../../build/practice_pkg/practice_pkg.egg-info/top_level.txt
+[0.480s] writing manifest file '../../build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[0.481s] reading manifest file '../../build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[0.481s] writing manifest file '../../build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[0.481s] running build
+[0.481s] running build_py
+[0.481s] creating /home/sk/unita_frist_step/build/practice_pkg/build
+[0.481s] creating /home/sk/unita_frist_step/build/practice_pkg/build/lib
+[0.481s] creating /home/sk/unita_frist_step/build/practice_pkg/build/lib/practice_pkg
+[0.482s] copying practice_pkg/test.py -> /home/sk/unita_frist_step/build/practice_pkg/build/lib/practice_pkg
+[0.482s] copying practice_pkg/__init__.py -> /home/sk/unita_frist_step/build/practice_pkg/build/lib/practice_pkg
+[0.482s] running install
+[0.482s] running install_lib
+[0.482s] creating /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[0.482s] copying /home/sk/unita_frist_step/build/practice_pkg/build/lib/practice_pkg/test.py -> /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[0.482s] copying /home/sk/unita_frist_step/build/practice_pkg/build/lib/practice_pkg/__init__.py -> /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[0.482s] byte-compiling /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/test.py to test.cpython-310.pyc
+[0.482s] byte-compiling /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__init__.py to __init__.cpython-310.pyc
+[0.483s] running install_data
+[0.483s] creating /home/sk/unita_frist_step/install/practice_pkg/share/ament_index
+[0.483s] creating /home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index
+[0.483s] creating /home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index/packages
+[0.483s] copying resource/practice_pkg -> /home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index/packages
+[0.483s] copying package.xml -> /home/sk/unita_frist_step/install/practice_pkg/share/practice_pkg
+[0.483s] running install_egg_info
+[0.484s] Copying ../../build/practice_pkg/practice_pkg.egg-info to /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info
+[0.484s] running install_scripts
+[0.495s] Installing test_node script to /home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg
+[0.495s] writing list of installed files to '/home/sk/unita_frist_step/build/practice_pkg/install.log'
+[0.508s] Invoked command in '/home/sk/unita_frist_step/src/practice_pkg' returned '0': PYTHONPATH=/home/sk/unita_frist_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/practice_pkg build --build-base /home/sk/unita_frist_step/build/practice_pkg/build install --record /home/sk/unita_frist_step/build/practice_pkg/install.log --install-scripts $base/lib/practice_pkg --single-version-externally-managed install_data

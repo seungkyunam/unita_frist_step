@@ -1,0 +1,32 @@
+digraph G {
+node [shape=box];
+"base_link" [label="base_link"];
+"chassis" [label="chassis"];
+"left_back_wheel" [label="left_back_wheel"];
+"left_front_axel" [label="left_front_axel"];
+"left_front_wheel" [label="left_front_wheel"];
+"right_back_wheel" [label="right_back_wheel"];
+"right_front_axel" [label="right_front_axel"];
+"right_front_wheel" [label="right_front_wheel"];
+"camera_link" [label="camera_link"];
+"camera_optical_frame" [label="camera_optical_frame"];
+node [shape=ellipse, color=blue, fontcolor=blue];
+"base_link" -> "base_link_to_chassis" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"base_link_to_chassis" -> "chassis"
+"chassis" -> "left_back_wheel_joint" [label="xyz: 0 0.114 0 \nrpy: 0 -0 0"]
+"left_back_wheel_joint" -> "left_back_wheel"
+"chassis" -> "left_front_axel_joint" [label="xyz: 0.324 0.114 0 \nrpy: 0 -0 0"]
+"left_front_axel_joint" -> "left_front_axel"
+"left_front_axel" -> "left_front_wheel_joint" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"left_front_wheel_joint" -> "left_front_wheel"
+"chassis" -> "right_back_wheel_joint" [label="xyz: 0 -0.114 0 \nrpy: 0 -0 0"]
+"right_back_wheel_joint" -> "right_back_wheel"
+"chassis" -> "right_front_axel_joint" [label="xyz: 0.324 -0.114 0 \nrpy: 0 -0 0"]
+"right_front_axel_joint" -> "right_front_axel"
+"right_front_axel" -> "right_front_wheel_joint" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"right_front_wheel_joint" -> "right_front_wheel"
+"base_link" -> "camera_joint" [label="xyz: 0.18 0 0.08 \nrpy: 0 -0 0"]
+"camera_joint" -> "camera_link"
+"camera_link" -> "camera_optical_joint" [label="xyz: 0 0 0 \nrpy: -1.5708 -0 -1.5708"]
+"camera_optical_joint" -> "camera_optical_frame"
+}

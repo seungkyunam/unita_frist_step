@@ -1,0 +1,17 @@
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/test.py
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/move_pulisher.py
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__init__.py
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__pycache__/test.cpython-310.pyc
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__pycache__/move_pulisher.cpython-310.pyc
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__pycache__/__init__.cpython-310.pyc
+/home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index/packages/practice_pkg
+/home/sk/unita_frist_step/install/practice_pkg/share/practice_pkg/package.xml
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/top_level.txt
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/requires.txt
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/PKG-INFO
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/entry_points.txt
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/SOURCES.txt
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/zip-safe
+/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info/dependency_links.txt
+/home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg/move_publisher_node=practice_pkg.move_publisher:mainturtle_pose_subscriber_node=practice_pkg.turtle_pose_subscriber:maincontinuous_finder.py_node
+/home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg/test_node

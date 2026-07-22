@@ -1,0 +1,19 @@
+[0.511s] Invoking command in '/home/sk/unita_frist_step/build/practice_pkg': PYTHONPATH=/home/sk/unita_frist_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sk/unita_frist_step/build/practice_pkg/build --no-deps symlink_data --force
+[0.651s] running develop
+[0.730s] running egg_info
+[0.730s] writing practice_pkg.egg-info/PKG-INFO
+[0.731s] writing dependency_links to practice_pkg.egg-info/dependency_links.txt
+[0.731s] writing entry points to practice_pkg.egg-info/entry_points.txt
+[0.731s] writing requirements to practice_pkg.egg-info/requires.txt
+[0.731s] writing top-level names to practice_pkg.egg-info/top_level.txt
+[0.732s] reading manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[0.732s] writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[0.733s] running build_ext
+[0.733s] Creating /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice-pkg.egg-link (link to .)
+[0.733s] Installing test_node script to /home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg
+[0.733s] 
+[0.734s] Installed /home/sk/unita_frist_step/build/practice_pkg
+[0.734s] running symlink_data
+[0.734s] symbolically linking /home/sk/unita_frist_step/build/practice_pkg/resource/practice_pkg -> /home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index/packages
+[0.734s] symbolically linking /home/sk/unita_frist_step/build/practice_pkg/package.xml -> /home/sk/unita_frist_step/install/practice_pkg/share/practice_pkg
+[0.751s] Invoked command in '/home/sk/unita_frist_step/build/practice_pkg' returned '0': PYTHONPATH=/home/sk/unita_frist_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sk/unita_frist_step/build/practice_pkg/build --no-deps symlink_data --force

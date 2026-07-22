@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing practice_pkg.egg-info/PKG-INFO
+writing dependency_links to practice_pkg.egg-info/dependency_links.txt
+writing entry points to practice_pkg.egg-info/entry_points.txt
+writing requirements to practice_pkg.egg-info/requires.txt
+writing top-level names to practice_pkg.egg-info/top_level.txt
+reading manifest file 'practice_pkg.egg-info/SOURCES.txt'
+writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice-pkg.egg-link (link to .)
+Installing test_node script to /home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg
+
+Installed /home/sk/unita_frist_step/build/practice_pkg
+running symlink_data
+symbolically linking /home/sk/unita_frist_step/build/practice_pkg/resource/practice_pkg -> /home/sk/unita_frist_step/install/practice_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/sk/unita_frist_step/build/practice_pkg/package.xml -> /home/sk/unita_frist_step/install/practice_pkg/share/practice_pkg

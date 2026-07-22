@@ -1,0 +1,4 @@
+[console_scripts]
+move_publisher_node=practice_pkg.move_publisher:mainturtle_pose_subscriber_node=practice_pkg.turtle_pose_subscriber:maincontinuous_finder.py_node = pract_pkg_continuous_finder.py:main
+test_node = practice_pkg.test:main
+

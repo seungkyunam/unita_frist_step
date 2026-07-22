@@ -1,0 +1,20 @@
+running egg_info
+writing ../build/practice_pkg/practice_pkg.egg-info/PKG-INFO
+writing dependency_links to ../build/practice_pkg/practice_pkg.egg-info/dependency_links.txt
+writing entry points to ../build/practice_pkg/practice_pkg.egg-info/entry_points.txt
+writing requirements to ../build/practice_pkg/practice_pkg.egg-info/requires.txt
+writing top-level names to ../build/practice_pkg/practice_pkg.egg-info/top_level.txt
+reading manifest file '../build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+writing manifest file '../build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../build/practice_pkg/practice_pkg.egg-info to /home/sk/unita_frist_step/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing move_publisher_node=practice_pkg.move_publisher:mainturtle_pose_subscriber_node=practice_pkg.turtle_pose_subscriber:maincontinuous_finder.py_node script to /home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg
+Installing test_node script to /home/sk/unita_frist_step/install/practice_pkg/lib/practice_pkg
+writing list of installed files to '/home/sk/unita_frist_step/build/practice_pkg/install.log'

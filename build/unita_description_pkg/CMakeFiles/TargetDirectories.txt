@@ -1,0 +1,9 @@
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/uninstall.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/unita_description_pkg_uninstall.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/test.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/edit_cache.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/rebuild_cache.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/list_install_components.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/install.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/install/local.dir
+/home/sk/unita_frist_step/build/unita_description_pkg/CMakeFiles/install/strip.dir

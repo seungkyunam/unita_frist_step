@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<robot name="unita">
+
+  <link name="base_link"/>
+
+  <joint name="base_link_to_chassis" type="fixed">
+    <parent link="base_link"/>
+    <child link="chassis"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="chassis">
+    <visual name="visual">
+      <origin xyz="0.19 0 0.02" rpy="0 0 0" />
+      <geometry>
+        <box size="0.52 0.281 0.025"/>
+      </geometry>
+    </visual>
+  </link>
+
+  <!-- Wheels -->
+  <link name="right_front_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.045" />
+      </geometry>
+    </visual>
+  </link>
+
+  <link name="left_front_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707 3.1414 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.045" />
+      </geometry>
+    </visual>
+  </link>
+
+  <link name="right_back_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.045" />
+      </geometry>
+    </visual>
+  </link>
+
+  <link name="left_back_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707 3.1414 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.045" />
+      </geometry>
+    </visual>
+  </link>
+
+  <!-- Front steering axels -->
+  <link name="right_front_axel"/>
+  <link name="left_front_axel"/>
+
+  <joint name="right_front_axel_joint" type="revolute">
+    <axis xyz="0 0 1" />
+    <parent link="chassis"/>
+    <child link="right_front_axel"/>
+    <origin xyz="0.324 -0.114 0" />
+    <limit effort="1000.0" lower="-0.4" upper="0.4" velocity="2.0"/>
+  </joint>
+
+  <joint name="left_front_axel_joint" type="revolute">
+    <axis xyz="0 0 1" />
+    <parent link="chassis"/>
+    <child link="left_front_axel"/>
+    <origin xyz="0.324 0.114 0" />
+    <limit effort="1000.0" lower="-0.4" upper="0.4" velocity="2.0"/>
+  </joint>
+
+  <!-- Front wheel joints (axel -> wheel) -->
+  <joint name="right_front_wheel_joint" type="continuous">
+    <axis xyz="0 1 0" />
+    <parent link="right_front_axel"/>
+    <child link="right_front_wheel"/>
+    <origin xyz="0 0 0" />
+  </joint>
+
+  <joint name="left_front_wheel_joint" type="continuous">
+    <axis xyz="0 1 0" />
+    <parent link="left_front_axel"/>
+    <child link="left_front_wheel"/>
+    <origin xyz="0 0 0" />
+  </joint>
+
+  <!-- Back wheel joints (chassis -> wheel) -->
+  <joint name="right_back_wheel_joint" type="continuous">
+    <axis xyz="0 1 0" />
+    <parent link="chassis"/>
+    <child link="right_back_wheel"/>
+    <origin xyz="0 -0.114 0" />
+  </joint>
+
+  <joint name="left_back_wheel_joint" type="continuous">
+  <axis xyz="0 1 0" />
+    <parent link="chassis"/>
+    <child link="left_back_wheel"/>
+    <origin xyz="0 0.114 0" />
+  </joint>
+
+  <link name="camera_link">
+    <visual>
+      <origin xyz="0 0 0.05" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.02 0.02"/>
+      </geometry>
+    </visual>
+  </link>
+  
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child  link="camera_link"/>
+    <origin xyz="0.18 0 0.08" rpy="0 0 0"/>
+  </joint>
+
+  <!-- 카메라 optical frame: 축 방향이 다름! -->
+  <link name="camera_optical_frame"/>
+  
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/>
+    <child  link="camera_optical_frame"/>
+    <origin xyz="0 0 0" rpy="-1.5708 0 -1.5708"/>  <!-- z=앞으로 돌려줌 -->
+  </joint>
+</robot>
